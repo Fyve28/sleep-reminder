@@ -1,4 +1,5 @@
 {
+  "type": "module",
   "name": "sleep-reminder",
   "version": "1.0.0",
   "description": "",
