@@ -15,6 +15,7 @@ client.on('clientReady', () => {
 // format: utc+0 in minutes since midnight
 const sleepstart = (12 - 2) * 60;
 const sleepend = (6 - 2) * 60;
+const emoji = 0
 
 client.on('messageCreate', async (message) => {
 	console.log("[Console] Bot: A message was sent!");

@@ -10,7 +10,17 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fyve28/sleep-reminder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Fyve28/sleep-reminder/issues"
+  },
+  "homepage": "https://github.com/Fyve28/sleep-reminder#readme",
   "dependencies": {
-    "discord.js": "^14.28.1"
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "sqlite3": "^6.0.1"
   }
 }
